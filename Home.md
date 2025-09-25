@@ -3,4 +3,4 @@
 # Hola chavalines
 
 ## Para mayor información
-Escribame aqui
+[Escribame aquí](https://github.com/kenny-farinoo/avengers-curso/wiki/Contact#contact)
